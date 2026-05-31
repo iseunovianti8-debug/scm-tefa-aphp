@@ -1,0 +1,162 @@
+{
+  "menu": [
+    {
+      "url": "/dashboard",
+      "name": "Dashboards",
+      "icon": "menu-icon icon-base bx bx-home-smile",
+      "slug": "dashboard",
+      "target": "_blank"
+    },
+    {
+      "name": "Mater Data",
+      "icon": "menu-icon icon-base bx bx-layout",
+      "slug": "layouts",
+      "submenu": [
+        {
+          "url": "/supplier",
+          "name": "Supplier",
+          "slug": "supplier"
+        },
+        {
+          "url": "/category",
+          "name": "Category",
+          "slug": "category"
+        },
+        {
+          "url": "/product",
+          "name": "Product",
+          "slug": "product"
+        }
+      ]
+    },
+    {
+      "name": "Source",
+      "icon": "menu-icon icon-base bx bx-link",
+      "slug": "bahan-baku",
+      "submenu": [
+        {
+          "url": "/pemasok/1",
+          "name": "Bakery",
+          "slug": "bahan-baku-bakery"
+        },
+        {
+          "url": "/pemasok/2",
+          "name": "Cafe",
+          "slug": "bahan-baku-cafe"
+        },
+        {
+          "url": "/pemasok/3",
+          "name": "Frozen",
+          "slug": "bahan-baku-frozen"
+        }
+      ]
+    },
+    {
+      "name": "Inventory",
+      "icon": "menu-icon icon-base bx bx-package",
+      "slug": "laravel-example",
+      "submenu": [
+        {
+          "url": "/inventory/1",
+          "name": "Inventory Bakery",
+          "slug": "inventory-bakery"
+        },
+        {
+          "url": "/inventory/2",
+          "name": "Inventory Cafe",
+          "slug": "inventory-cafe"
+        },
+        {
+          "url": "/inventory/3",
+          "name": "Inventory Frozen",
+          "slug": "inventory-frozen"
+        }
+      ]
+    },
+    {
+      "name": "Produksi",
+      "icon": "menu-icon icon-base bx bx-cog",
+      "slug": "produksi",
+      "submenu": [
+        {
+          "url": "/produksi/1",
+          "name": "Produksi Bakery",
+          "slug": "produksi-bakery"
+        },
+        {
+          "url": "/produksi/2",
+          "name": "Produksi Cafe",
+          "slug": "produksi-cafe"
+        },
+        {
+          "url": "/produksi/3",
+          "name": "Produksi Frozen",
+          "slug": "produksi-frozen"
+        }
+      ]
+    },
+    {
+      "name": "Penjualan",
+      "icon": "menu-icon icon-base bx bx-cart",
+      "slug": "penjualan",
+      "submenu": [
+        {
+          "url": "/penjualan/1",
+          "name": "Bakery",
+          "slug": "penjualan-bakery"
+        },
+        {
+          "url": "/penjualan/2",
+          "name": "Cafe",
+          "slug": "penjualan-cafe"
+        },
+        {
+          "url": "/penjualan/3",
+          "name": "Frozen Food",
+          "slug": "penjualan-frozen"
+        }
+      ]
+    },
+    {
+      "url": "/laporan",
+      "name": "Laporan Keuangan",
+      "icon": "menu-icon icon-base bx bx-bar-chart-alt-2",
+      "slug": "laporan"
+    },
+    {
+      "menuHeader": "Absensi"
+    },
+    {
+      "url": "/absensi",
+      "name": "Absensi Siswa",
+      "icon": "menu-icon icon-base bx bx-user-check",
+      "slug": "absensi-siswa",
+      "target": "_blank"
+    },
+    {
+      "name": "Authentications",
+      "icon": "menu-icon icon-base bx bx-lock-open-alt",
+      "slug": "auth",
+      "submenu": [
+        {
+          "url": "auth/login-basic",
+          "name": "Login",
+          "slug": "auth-login-basic",
+          "target": "_blank"
+        },
+        {
+          "url": "auth/register-basic",
+          "name": "Register",
+          "slug": "auth-register-basic",
+          "target": "_blank"
+        },
+        {
+          "url": "auth/forgot-password-basic",
+          "name": "Forgot Password",
+          "slug": "auth-forgot-password-basic",
+          "target": "_blank"
+        }
+      ]
+    }
+  ]
+}
